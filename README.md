@@ -5,7 +5,7 @@
 
 <br>
 
-I study medicine at Benha and build web and desktop software in Cairo. At [Wareed](https://wareed.io), I work on the path from a patient’s first WhatsApp message to a confirmed appointment. Outside healthcare, I build tools for people who sell software, organize their work, or study online.
+I study medicine and build web and desktop software in Cairo. At [Wareed](https://wareed.io), I work on the path from a patient’s first WhatsApp message to a confirmed appointment. Outside healthcare, I build tools for people who sell software, organize their work, or study online.
 
 [Portfolio](https://omar.wareed.io) · [Résumé](https://omar.wareed.io/assets/omarsuleiman.pdf) · [Email](mailto:omar@wareed.io) · [Instagram](https://instagram.com/omar_suleiman14)
 
