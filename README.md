@@ -15,9 +15,9 @@ I study medicine and build web and desktop software in Cairo. At [Wareed](https:
 
 | Project | What it is | Links |
 | :--- | :--- | :--- |
-| **[OpenBoard](https://github.com/igorsyrbu/openboard)** | Open-source local-first desktop project manager with a shared Rust core, CLI, and MCP server. Built and maintain the native Windows (WinUI 3) app. | [Site](https://igorsyrbu.github.io/openboard/) · [Merged PRs](https://github.com/igorsyrbu/openboard/pulls?q=is%3Apr+is%3Amerged+author%3Aomar-Suleiman14) |
+| **[OpenBoard](https://github.com/igorsyrbu/openboard)** | Open-source local-first desktop project manager with a shared Rust core, CLI, and MCP server. I built the native Windows app with WinUI 3. | [Site](https://igorsyrbu.github.io/openboard/) · [Merged PRs](https://github.com/igorsyrbu/openboard/pulls?q=is%3Apr+is%3Amerged+author%3Aomar-Suleiman14) |
 | **[Max](https://max.wareed.io)** | Open-source workspace for notes, nested pages, personal databases, link graphs, and OAuth-enabled MCP connections for Claude and ChatGPT. | [App](https://max.wareed.io) · [Source](https://github.com/omar-Suleiman14/max) |
-| **[Manteq](https://manteq.wareed.io)** | Merchant-of-record payment infrastructure for selling software, subscriptions, and digital downloads in EGP, with a double-entry ledger and SDKs across 8 languages. | [App](https://manteq.wareed.io) · [Open Source](https://manteq.wareed.io/open-source) |
+| **[Manteq](https://manteq.wareed.io)** | Merchant-of-record payment infrastructure for selling software, subscriptions, and digital downloads in EGP, with a double-entry ledger and SDKs for languages including Python, Go, and Rust. | [App](https://manteq.wareed.io) · [Open Source](https://manteq.wareed.io/open-source) |
 | **[Chaos](https://chaos.fail)** | Teaching and learning platform for lessons, courses, quizzes, flashcards, live classroom games, and forms, with English/Arabic support and MCP. | [App](https://chaos.fail) · [Index](https://index.chaos.fail) |
 | **[Wareed](https://wareed.io)** | Clinic management platform bringing appointment scheduling, patient WhatsApp conversations, and an AI receptionist into one workspace. | [Site](https://wareed.io) |
 
@@ -27,7 +27,7 @@ I study medicine and build web and desktop software in Cairo. At [Wareed](https:
 
 #### [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard) — Native Windows Port & Maintenance
 
-Over **[56 merged pull requests](https://github.com/igorsyrbu/openboard/pulls?q=is%3Apr+is%3Amerged+author%3Aomar-Suleiman14)** across the WinUI 3 desktop client and the shared Rust core:
+I led the Windows port and contributed to the shared Rust core. [View my merged pull requests on GitHub](https://github.com/igorsyrbu/openboard/pulls?q=is%3Apr+is%3Amerged+author%3Aomar-Suleiman14).
 
 - **Native Windows architecture** — Built the C# / .NET 8 / WinUI 3 client on top of the shared Rust FFI core ([PR #3](https://github.com/igorsyrbu/openboard/pull/3)), linked the CRT statically for zero-prerequisite x64/ARM64 installs ([PR #66](https://github.com/igorsyrbu/openboard/pull/66)), and fixed Windows child console window spawning for connectors and Git ([PR #226](https://github.com/igorsyrbu/openboard/pull/226)).
 - **Performance** — Replaced DOM JSON deserialization across the Rust FFI boundary with direct UTF-8 `Utf8JsonReader` parsing, cutting a 10,000-task Home reload from **1,064 ms to 288 ms** (`3.7×` faster, `65%` less memory allocated) ([PR #114](https://github.com/igorsyrbu/openboard/pull/114)); eliminated duplicate startup FFI reads ([PR #119](https://github.com/igorsyrbu/openboard/pull/119)), cached brushes and skipped unchanged redraws ([PR #92](https://github.com/igorsyrbu/openboard/pull/92)), and sped up board and panel rendering ([PR #61](https://github.com/igorsyrbu/openboard/pull/61)).
