@@ -26,15 +26,15 @@ I use TypeScript, React and Next.js for the web, and C# and Rust for desktop app
 <summary><b>More projects</b></summary>
 <br>
 
+- **[Bubblegum](https://arcade.wareed.io)** — Two-player games for people in different places.
+- **[OSS Studio](https://ossstudio.pages.dev)** — A 3D museum of open-source software.
 - **[Chaos](https://chaos.fail)** — Lessons, courses, quizzes and live classroom games.
+- **[Chess by Chaos](https://chess.chaos.fail)** — Play a bot, solve puzzles and analyze your games.
 - **[Chaos Index](https://index.chaos.fail)** — Medical lectures and questions, searchable by module.
 - **[BrideTouch](https://bridetouch.pages.dev)** — A storefront and stock dashboard for handmade goods.
-- **[Bubblegum](https://arcade.wareed.io)** — Two-player games for people in different places.
 - **[Candyssss](https://candyssss.pages.dev)** — A rose made of “I love you” in 117 languages.
 - **[Flashcards Studio](https://flashcard.chaos.fail)** — Design, study and print two-sided flashcards.
-- **[OSS Studio](https://ossstudio.pages.dev)** — A 3D museum of open-source software.
 - **[Pharmacy Quest](https://mnmn-52x.pages.dev)** — A pixel-art quiz game for a pharmacy presentation.
-- **[Chess by Chaos](https://chess.chaos.fail)** — Play a bot, solve puzzles and analyze your games.
 - **[Zarf](https://zarf.wareed.io)** — Bilingual digital wedding invitations with RSVPs and passes.
 
 </details>
