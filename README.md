@@ -26,7 +26,7 @@ I use TypeScript, React and Next.js for the web, and C# and Rust for desktop app
 <summary><b>More projects</b></summary>
 <br>
 
-- **[Bubblegum](https://arcade.wareed.io)** — Two-player games for people in different places.
+- **[Bubblegum](https://bubblegum.wareed.io)** — Two-player games for people in different places.
 - **[OSS Studio](https://ossstudio.pages.dev)** — A 3D museum of open-source software.
 - **[Chaos](https://chaos.fail)** — Lessons, courses, quizzes and live classroom games.
 - **[Chess by Chaos](https://chess.chaos.fail)** — Play a bot, solve puzzles and analyze your games.
