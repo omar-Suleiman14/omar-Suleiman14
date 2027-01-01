@@ -1,6 +1,26 @@
-<p><a href="https://omar.wareed.io"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/intro-phone-dark.svg"><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/intro-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg"><img src="./assets/intro-light.svg" width="100%" align="top" alt="I’m Omar Suleiman. I’m a software engineer in Cairo. I build web and desktop apps and study medicine at Benha."></picture></a><a href="https://manteq.wareed.io"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/manteq-phone-dark.svg"><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/manteq-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/manteq-dark.svg"><img src="./assets/manteq-light.svg" width="100%" align="top" alt="I built Manteq so developers in Egypt can sell software and subscriptions in Egyptian pounds. I made it safe to retry payments without charging twice."></picture></a><a href="https://max.wareed.io"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/max-phone-dark.svg"><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/max-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/max-dark.svg"><img src="./assets/max-light.svg" width="100%" align="top" alt="I built Max, a private workspace for notes and databases. I started with an offline desktop app, then brought it to the web."></picture></a><a href="https://igorsyrbu.github.io/openboard/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/openboard-windows-phone-dark.svg"><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/openboard-windows-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/openboard-windows-dark.svg"><img src="./assets/openboard-windows-light.svg" width="100%" align="top" alt="I helped build OpenBoard, an open-source project manager. I cut reload time for a 10,000-task board from 1,064 ms to 288 ms."></picture></a><a href="https://wareed.io"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/wareed-phone-dark.svg"><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/wareed-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/wareed-dark.svg"><img src="./assets/wareed-light.svg" width="100%" align="top" alt="I co-founded Wareed and built an AI receptionist that answers patient questions and books appointments over WhatsApp."></picture></a><a href="https://omar.wareed.io"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/background-phone-dark.svg"><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/background-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/background-dark.svg"><img src="./assets/background-light.svg" width="100%" align="top" alt="Experience At Wareed, I build clinic software. I’ve also worked as a freelance developer. I worked in customer service at Teleperformance in 2026 and in sales and support at Concentrix from 2025 to 2026. Tools I use I use TypeScript, React and Next.js for the web, and C# and Rust for desktop apps. I work with PostgreSQL, SQLite and Convex."></picture></a></p>
+# I’m Omar Suleiman.
 
-<p align="center"><a href="https://omar.wareed.io">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:omar@wareed.io">omar@wareed.io</a> &nbsp;·&nbsp; <a href="https://omar.wareed.io/assets/omarsuleiman.pdf">Résumé</a> &nbsp;·&nbsp; <a href="https://omar.wareed.io/play">☾&nbsp;Play Dream</a></p>
+I’m a software engineer in Cairo. I build web and desktop apps and study medicine at Benha.
+
+[Portfolio](https://omar.wareed.io) · [omar@wareed.io](mailto:omar@wareed.io) · [Résumé](https://omar.wareed.io/assets/omarsuleiman.pdf) · [☾ Play Dream](https://omar.wareed.io/play)
+
+I built <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/manteq-dark.svg"><img src="./assets/manteq-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[Manteq](https://manteq.wareed.io)** so developers in Egypt can sell software and subscriptions in Egyptian pounds. I made it safe to retry payments without charging twice.
+
+I built <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/max-dark.svg"><img src="./assets/max-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[Max](https://max.wareed.io)**, a private workspace for notes and databases. I started with an offline desktop app, then brought it to the web.
+
+I helped build <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/openboard-windows-dark.svg"><img src="./assets/openboard-windows-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[OpenBoard](https://igorsyrbu.github.io/openboard/)**, an open-source project manager. I cut reload time for a 10,000-task board from 1,064 ms to 288 ms.
+
+I co-founded <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/wareed-dark.svg"><img src="./assets/wareed-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[Wareed](https://wareed.io)** and built an AI receptionist that answers patient questions and books appointments over WhatsApp.
+
+### Experience
+
+At Wareed, I build clinic software. I’ve also worked as a freelance developer.
+
+I worked in customer service at Teleperformance in 2026 and in sales and support at Concentrix from 2025 to 2026.
+
+### Tools I use
+
+I use TypeScript, React and Next.js for the web, and C# and Rust for desktop apps. I work with PostgreSQL, SQLite and Convex.
 
 <details>
 <summary><b>More projects</b></summary>
@@ -21,7 +41,7 @@
 
 </details>
 
-<!-- Everything above is drawn by scripts/profile.py in the portfolio repository. -->
+<!-- Everything above is written by scripts/profile.py in the portfolio repository. -->
 
 <details>
 <summary><b>Open-source contributions</b></summary>
