@@ -1,29 +1,31 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Omar Suleiman — Software Engineer · Cairo, Egypt" src="./assets/header-light.svg" width="100%">
-</picture>
+<p><a href="https://omar.wareed.io"><picture><source media="(max-width: 600px)" srcset="./assets/intro-phone.svg"><img src="./assets/intro.svg" width="100%" align="top" alt="I’m Omar Suleiman. I’m a software engineer in Cairo. I build web and desktop apps and study medicine at Benha."></picture></a><a href="https://manteq.wareed.io"><picture><source media="(max-width: 600px)" srcset="./assets/manteq-phone.svg"><img src="./assets/manteq.svg" width="100%" align="top" alt="I built Manteq so developers in Egypt can sell software and subscriptions in Egyptian pounds. I made it safe to retry payments without charging twice."></picture></a><a href="https://max.wareed.io"><picture><source media="(max-width: 600px)" srcset="./assets/max-phone.svg"><img src="./assets/max.svg" width="100%" align="top" alt="I built Max, a private workspace for notes and databases. I started with an offline desktop app, then brought it to the web."></picture></a><a href="https://igorsyrbu.github.io/openboard/"><picture><source media="(max-width: 600px)" srcset="./assets/openboard-windows-phone.svg"><img src="./assets/openboard-windows.svg" width="100%" align="top" alt="I helped build OpenBoard, an open-source project manager. I cut reload time for a 10,000-task board from 1,064 ms to 288 ms."></picture></a><a href="https://wareed.io"><picture><source media="(max-width: 600px)" srcset="./assets/wareed-phone.svg"><img src="./assets/wareed.svg" width="100%" align="top" alt="I co-founded Wareed and built an AI receptionist that answers patient questions and books appointments over WhatsApp."></picture></a><a href="https://omar.wareed.io"><picture><source media="(max-width: 600px)" srcset="./assets/background-phone.svg"><img src="./assets/background.svg" width="100%" align="top" alt="Experience At Wareed, I build clinic software. I’ve also worked as a freelance developer. I worked in customer service at Teleperformance in 2026 and in sales and support at Concentrix from 2025 to 2026. Tools I use I use TypeScript, React and Next.js for the web, and C# and Rust for desktop apps. I work with PostgreSQL, SQLite and Convex."></picture></a></p>
 
+<p align="center"><a href="https://omar.wareed.io">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:omar@wareed.io">omar@wareed.io</a> &nbsp;·&nbsp; <a href="https://omar.wareed.io/assets/omarsuleiman.pdf">Résumé</a> &nbsp;·&nbsp; <a href="https://omar.wareed.io/play">☾&nbsp;Play Dream</a></p>
+
+<details>
+<summary><b>More projects</b></summary>
 <br>
 
-I study medicine and build web and desktop software in Cairo. At [Wareed](https://wareed.io), I work on the path from a patient’s first WhatsApp message to a confirmed appointment. Outside healthcare, I build tools for people who sell software, organize their work, or study online.
+- **[Chaos](https://chaos.fail)** — Lessons, courses, quizzes and live classroom games.
+- **[Chaos Index](https://index.chaos.fail)** — Medical lectures and questions, searchable by module.
+- **[BrideTouch](https://bridetouch.pages.dev)** — A storefront and stock dashboard for handmade goods.
+- **[Our Games](https://arcade.wareed.io)** — Two-player games for people in different places.
+- **[Candyssss](https://candyssss.pages.dev)** — A rose made of “I love you” in 117 languages.
+- **[Mermer](https://mermereg.com)** — Find and book doctors in Egypt.
+- **[Flashcards Studio](https://flashcard.chaos.fail)** — Design, study and print two-sided flashcards.
+- **[OSS Studio](https://ossstudio.pages.dev)** — A 3D museum of open-source software.
+- **[Quota Manager](https://github.com/UserJoo9/QuotaManager/pull/17)** — Passkey sign-in for a home internet quota manager.
+- **[Pharmacy Quest](https://mnmn-52x.pages.dev)** — A pixel-art quiz game for a pharmacy presentation.
+- **[Chess by Chaos](https://chess.chaos.fail)** — Play a bot, solve puzzles and analyze your games.
+- **[Zarf](https://zarf.wareed.io)** — Bilingual digital wedding invitations with RSVPs and passes.
 
-[Portfolio](https://omar.wareed.io) · [Résumé](https://omar.wareed.io/assets/omarsuleiman.pdf) · [Email](mailto:omar@wareed.io) · [Instagram](https://instagram.com/omar_suleiman14)
+</details>
 
----
+<!-- Everything above is drawn by scripts/profile.py in the portfolio repository. -->
 
-### Selected work
-
-| Project | What it is | Links |
-| :--- | :--- | :--- |
-| **[OpenBoard](https://github.com/igorsyrbu/openboard)** | Open-source local-first desktop project manager with a shared Rust core, CLI, and MCP server. I built the native Windows app with WinUI 3. | [Site](https://igorsyrbu.github.io/openboard/) · [Merged PRs](https://github.com/igorsyrbu/openboard/pulls?q=is%3Apr+is%3Amerged+author%3Aomar-Suleiman14) |
-| **[Max](https://max.wareed.io)** | Open-source workspace for notes, nested pages, personal databases, link graphs, and OAuth-enabled MCP connections for Claude and ChatGPT. | [App](https://max.wareed.io) · [Source](https://github.com/omar-Suleiman14/max) |
-| **[Manteq](https://manteq.wareed.io)** | Merchant-of-record payment infrastructure for selling software, subscriptions, and digital downloads in EGP, with a double-entry ledger and SDKs for languages including Python, Go, and Rust. | [App](https://manteq.wareed.io) · [Open Source](https://manteq.wareed.io/open-source) |
-| **[Chaos](https://chaos.fail)** | Teaching and learning platform for lessons, courses, quizzes, flashcards, live classroom games, and forms, with English/Arabic support and MCP. | [App](https://chaos.fail) · [Index](https://index.chaos.fail) |
-| **[Wareed](https://wareed.io)** | Clinic management platform bringing appointment scheduling, patient WhatsApp conversations, and an AI receptionist into one workspace. | [Site](https://wareed.io) |
-
----
-
-### Open-source contributions
+<details>
+<summary><b>Open-source contributions</b></summary>
+<br>
 
 #### [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard) — Native Windows Port & Maintenance
 
@@ -36,17 +38,17 @@ I led the Windows port and contributed to the shared Rust core. [View my merged 
 
 Also contributed WebAuthn passkey registration, sign-in, and replay-protection tests to [UserJoo9/QuotaManager](https://github.com/UserJoo9/QuotaManager/pull/17).
 
----
+</details>
 
-### Manteq Open-Source Ecosystem
+<details>
+<summary><b>Manteq SDKs and integrations</b></summary>
+<br>
 
 Published developer tools and multi-language SDKs for [Manteq](https://manteq.wareed.io/open-source):
 
 - **Core & Integrations:** [manteq-node](https://github.com/omar-Suleiman14/manteq-node) · [manteq-ui](https://github.com/omar-Suleiman14/manteq-ui) · [manteq-convex](https://github.com/omar-Suleiman14/manteq-convex) · [manteq-better-auth](https://github.com/omar-Suleiman14/manteq-better-auth) · [manteq-sandbox](https://github.com/omar-Suleiman14/manteq-sandbox)
 - **Language SDKs:** [Python](https://github.com/omar-Suleiman14/manteq-python) · [Go](https://github.com/omar-Suleiman14/manteq-go) · [Rust](https://github.com/omar-Suleiman14/manteq-rust) · [PHP](https://github.com/omar-Suleiman14/manteq-php) · [Ruby](https://github.com/omar-Suleiman14/manteq-ruby) · [Java](https://github.com/omar-Suleiman14/manteq-java) · [.NET](https://github.com/omar-Suleiman14/manteq-dotnet)
 
----
+</details>
 
-### Core Stack
-
-`TypeScript` · `Next.js` · `React` · `Convex` · `NestJS` · `PostgreSQL` · `C# / WinUI 3` · `Rust` · `SQLite` · `Cloudflare` · `MCP`
+<p align="center"><a href="https://github.com/omar-Suleiman14/max">Max source</a> &nbsp;·&nbsp; <a href="https://instagram.com/omar_suleiman14">Instagram</a></p>
