@@ -6,9 +6,9 @@ I’m a software engineer in Cairo. I build web and desktop apps and study medic
 
 I built <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/manteq-dark.svg"><img src="./assets/manteq-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[Manteq](https://manteq.wareed.io)** so developers in Egypt can sell software and subscriptions in Egyptian pounds. I made it safe to retry payments without charging twice.
 
-I built <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/max-dark.svg"><img src="./assets/max-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[Max](https://max.wareed.io)**, a private workspace for notes and databases. I started with an offline desktop app, then brought it to the web.
-
 I’m the top contributor to <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/openboard-windows-dark.svg"><img src="./assets/openboard-windows-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[OpenBoard](https://igorsyrbu.github.io/openboard/)**, an open-source project manager. I built and maintain its Windows app, and cut reload time for a 10,000-task board from 1,064 ms to 288 ms.
+
+I built <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/max-dark.svg"><img src="./assets/max-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[Max](https://max.wareed.io)**, a private workspace for notes and databases. I started with an offline desktop app, then brought it to the web.
 
 I co-founded <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/wareed-dark.svg"><img src="./assets/wareed-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[Wareed](https://wareed.io)** and built an AI receptionist that answers patient questions and books appointments over WhatsApp.
 
@@ -29,12 +29,10 @@ I use TypeScript, React and Next.js for the web, and C# and Rust for desktop app
 - **[Chaos](https://chaos.fail)** — Lessons, courses, quizzes and live classroom games.
 - **[Chaos Index](https://index.chaos.fail)** — Medical lectures and questions, searchable by module.
 - **[BrideTouch](https://bridetouch.pages.dev)** — A storefront and stock dashboard for handmade goods.
-- **[Our Games](https://arcade.wareed.io)** — Two-player games for people in different places.
+- **[Bubblegum](https://arcade.wareed.io)** — Two-player games for people in different places.
 - **[Candyssss](https://candyssss.pages.dev)** — A rose made of “I love you” in 117 languages.
-- **[Mermer](https://mermereg.com)** — Find and book doctors in Egypt.
 - **[Flashcards Studio](https://flashcard.chaos.fail)** — Design, study and print two-sided flashcards.
 - **[OSS Studio](https://ossstudio.pages.dev)** — A 3D museum of open-source software.
-- **[Quota Manager](https://github.com/UserJoo9/QuotaManager/pull/17)** — Passkey sign-in for a home internet quota manager.
 - **[Pharmacy Quest](https://mnmn-52x.pages.dev)** — A pixel-art quiz game for a pharmacy presentation.
 - **[Chess by Chaos](https://chess.chaos.fail)** — Play a bot, solve puzzles and analyze your games.
 - **[Zarf](https://zarf.wareed.io)** — Bilingual digital wedding invitations with RSVPs and passes.
@@ -55,8 +53,6 @@ I’m the project’s top contributor. I built and maintain the Windows app, whe
 - **Performance** — Replaced DOM JSON deserialization across the Rust FFI boundary with direct UTF-8 `Utf8JsonReader` parsing, cutting a 10,000-task Home reload from **1,064 ms to 288 ms** (`3.7×` faster, `65%` less memory allocated) ([PR #114](https://github.com/igorsyrbu/openboard/pull/114)); eliminated duplicate startup FFI reads ([PR #119](https://github.com/igorsyrbu/openboard/pull/119)), cached brushes and skipped unchanged redraws ([PR #92](https://github.com/igorsyrbu/openboard/pull/92)), and sped up board and panel rendering ([PR #61](https://github.com/igorsyrbu/openboard/pull/61)).
 - **Core & workflow features** — Added task dependencies and evidence links ([PR #77](https://github.com/igorsyrbu/openboard/pull/77)), offline import from Jira, Linear, and GitHub exports ([PR #87](https://github.com/igorsyrbu/openboard/pull/87)), local Git repository linking and commit inspection ([PR #192](https://github.com/igorsyrbu/openboard/pull/192)), board swimlanes ([PR #89](https://github.com/igorsyrbu/openboard/pull/89)), actor tracking and revert in History ([PR #71](https://github.com/igorsyrbu/openboard/pull/71), [PR #131](https://github.com/igorsyrbu/openboard/pull/131)), and batch MCP agent tools ([PR #85](https://github.com/igorsyrbu/openboard/pull/85)).
 - **UI & interaction craft** — Added native spring motion ([PR #128](https://github.com/igorsyrbu/openboard/pull/128)), the Arc-style dot-matrix theme editor ([PR #72](https://github.com/igorsyrbu/openboard/pull/72)), keyboard shortcut cheat sheet and `Ctrl+K` label filtering ([PR #73](https://github.com/igorsyrbu/openboard/pull/73), [PR #191](https://github.com/igorsyrbu/openboard/pull/191)), responsive narrow-window layout ([PR #127](https://github.com/igorsyrbu/openboard/pull/127)), and resizable task panels ([PR #196](https://github.com/igorsyrbu/openboard/pull/196)).
-
-Also contributed WebAuthn passkey registration, sign-in, and replay-protection tests to [UserJoo9/QuotaManager](https://github.com/UserJoo9/QuotaManager/pull/17).
 
 </details>
 
