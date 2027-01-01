@@ -8,7 +8,7 @@ I built <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/m
 
 I built <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/max-dark.svg"><img src="./assets/max-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[Max](https://max.wareed.io)**, a private workspace for notes and databases. I started with an offline desktop app, then brought it to the web.
 
-I’m the top contributor to <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/openboard-windows-dark.svg"><img src="./assets/openboard-windows-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[OpenBoard](https://igorsyrbu.github.io/openboard/)**, an open-source project manager. I built its Windows app and cut reload time for a 10,000-task board from 1,064 ms to 288 ms.
+I’m the top contributor to <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/openboard-windows-dark.svg"><img src="./assets/openboard-windows-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[OpenBoard](https://igorsyrbu.github.io/openboard/)**, an open-source project manager. I built and maintain its Windows app, and cut reload time for a 10,000-task board from 1,064 ms to 288 ms.
 
 I co-founded <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/wareed-dark.svg"><img src="./assets/wareed-light.svg" width="18" height="18" align="absmiddle" alt=""></picture> **[Wareed](https://wareed.io)** and built an AI receptionist that answers patient questions and books appointments over WhatsApp.
 
@@ -49,7 +49,7 @@ I use TypeScript, React and Next.js for the web, and C# and Rust for desktop app
 
 #### [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard) — Native Windows Port & Maintenance
 
-I’m the project’s top contributor. I built the Windows app, work on the shared Rust core, and review other contributors’ pull requests. [View my merged pull requests on GitHub](https://github.com/igorsyrbu/openboard/pulls?q=is%3Apr+is%3Amerged+author%3Aomar-Suleiman14).
+I’m the project’s top contributor. I built and maintain the Windows app, where I review and merge other contributors’ pull requests, and I work on the shared Rust core. [View my merged pull requests on GitHub](https://github.com/igorsyrbu/openboard/pulls?q=is%3Apr+is%3Amerged+author%3Aomar-Suleiman14).
 
 - **Native Windows architecture** — Built the C# / .NET 8 / WinUI 3 client on top of the shared Rust FFI core ([PR #3](https://github.com/igorsyrbu/openboard/pull/3)), linked the CRT statically for zero-prerequisite x64/ARM64 installs ([PR #66](https://github.com/igorsyrbu/openboard/pull/66)), and fixed Windows child console window spawning for connectors and Git ([PR #226](https://github.com/igorsyrbu/openboard/pull/226)).
 - **Performance** — Replaced DOM JSON deserialization across the Rust FFI boundary with direct UTF-8 `Utf8JsonReader` parsing, cutting a 10,000-task Home reload from **1,064 ms to 288 ms** (`3.7×` faster, `65%` less memory allocated) ([PR #114](https://github.com/igorsyrbu/openboard/pull/114)); eliminated duplicate startup FFI reads ([PR #119](https://github.com/igorsyrbu/openboard/pull/119)), cached brushes and skipped unchanged redraws ([PR #92](https://github.com/igorsyrbu/openboard/pull/92)), and sped up board and panel rendering ([PR #61](https://github.com/igorsyrbu/openboard/pull/61)).
